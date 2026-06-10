@@ -81,7 +81,7 @@ export function WelcomeCopaStep() {
           className="flex w-full flex-col items-center"
         >
           <Link
-            href="/promo-copa/quiz"
+            href="/quiz"
             onClick={() => void trackClicked(WELCOME_CTA)}
             className="bg-pfc-green-cta pfc-shadow-cta pfc-cta-glow group inline-flex h-14 w-full items-center justify-center gap-2 rounded-full px-6 text-[16px] font-semibold text-white transition-all active:scale-[0.98]"
           >

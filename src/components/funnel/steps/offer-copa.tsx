@@ -264,7 +264,7 @@ export function OfferCopaStep() {
     <>
       {/* Back-redirect: se o usuário apertar voltar nesta tela, vai pra
           página de oferta de recuperação preservando os utms. */}
-      <BackRedirectGuard url="/promo-copa/oferta" />
+      <BackRedirectGuard url="/oferta" />
       <StickyOfferHeader remaining={remaining} onCta={handleCheckout} />
       <StepShell stepKey="offer">
         {/* ── 1. Header personalizado (estilo Liven "Your X Plan is ready") ── */}
